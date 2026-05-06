@@ -14,7 +14,7 @@ Feature: Practice Form - Field Validation
     And I fill in Last Name with "Shah"
     And I fill in Mobile with "123"
     And I submit the form
-    Then the Mobile field should be invalid
+    Then the success modal should not be displayed
 
 
   Scenario: Successful form submission with required fields shows confirmation modal

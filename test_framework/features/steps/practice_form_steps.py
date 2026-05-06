@@ -70,3 +70,7 @@ def step_assert_modal_student_name(context, expected_name):
 def step_assert_modal_student_email(context, expected_email):
     actual = context.page.get_modal_value("Student Email")
     assert actual == expected_email
+
+@then("the success modal should not be displayed")
+def step_assert_modal_not_displayed(context):
+    assert not context.page.is_present_modal()

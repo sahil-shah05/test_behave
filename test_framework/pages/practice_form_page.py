@@ -68,3 +68,6 @@ class PracticeFormPage(BasePage):
     def close_modal(self):
         self.action.click(self.MODAL_CLOSE_BTN)
 
+    def is_present_modal(self):
+        return self.action.is_present(self.MODAL_TITLE, timeout=3)
+

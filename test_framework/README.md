@@ -29,7 +29,7 @@ test_framework/
 
 ## Setup
 
-**Prerequisites:** Python 3.8+, Google Chrome, [Allure CLI](https://github.com/allure-framework/allure2/releases)
+### 1. Python dependencies
 
 ```powershell
 pip install -r requirements.txt
@@ -37,7 +37,23 @@ pip install -r requirements.txt
 
 ChromeDriver is downloaded automatically on first run.
 
+### 2. Allure CLI
+
+The `allure-behave` adapter is included in `requirements.txt`. The **Allure CLI** is a separate tool needed to open the HTML report and must be installed once.
+
+**Windows (Scoop)**
+```powershell
+scoop install allure
+```
+
+**Manual install**  
+Download the latest zip from the [Allure releases page](https://github.com/allure-framework/allure2/releases), extract it, and add the `bin/` folder to your system `PATH`.
+
+> Allure CLI requires Java 8 or later. Verify with `java -version`.
+
 ## Running Tests
+
+
 
 ```powershell
 # Run all tests
@@ -55,3 +71,6 @@ allure serve allure-results
 # Run with terminal output and Allure together
 behave features/ -f pretty -f allure_behave.formatter:AllureFormatter -o allure-results
 ```
+## Allure Report
+
+![img.png](img.png)
